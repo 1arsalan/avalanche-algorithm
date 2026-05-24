@@ -1,7 +1,7 @@
 # "Large-Scale ML Classification"
 
 **Repository:** avalanche-algorithm  
-**Link:** https://github.com/YOUR_USERNAME/avalanche-algorithm
+Link: https://github.com/1arsalan/avalanche-algorithm
 
 ---
 
@@ -122,7 +122,7 @@ Mean CV Score: 0.8716 (+/- 0.0042)
 ✅ PROJECT COMPLETED SUCCESSFULLY!
 
 🔗 Links
-Repository: https://github.com/YOUR_USERNAME/avalanche-algorithm
+Repository: https://github.com/1arsalan/avalanche-algorithm
 License: MIT
 
 👨‍💻 Author
